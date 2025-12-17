@@ -6,9 +6,9 @@ use Illuminate\Http\Request;
 
 class HomeController extends Controller
 {
-    publicfunctionindex()
+    public function index()
     {
-        return'index';
+        return view('welcome');
     }
 
 }
